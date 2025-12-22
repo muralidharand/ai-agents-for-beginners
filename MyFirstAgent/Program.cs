@@ -4,7 +4,7 @@ using OpenAI;
 using OpenAI.Chat;
 
 // 1. Create the OpenAI ChatClient from the official OpenAI SDK
-var apiKey = "<>";
+var apiKey = "";
  
 ChatClient chatClient = new OpenAIClient(apiKey).GetChatClient("gpt-4o-mini");
 
