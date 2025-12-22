@@ -11,7 +11,8 @@ internal class Program
     {
         // 1. Add your API key.
         // For local experiments, hardcoding is fine.
-         const string apiKey = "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";
+         const string apiKey = Environment.GetEnvironmentVariable("OPENAI_API_KEY")
+    ?? throw new InvalidOperationException("OPENAI_API_KEY environment variable is not set.");
 
         if (apiKey.Contains("YOUR_API_KEY_HERE"))
         {
